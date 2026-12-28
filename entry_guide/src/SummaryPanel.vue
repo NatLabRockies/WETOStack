@@ -10,6 +10,10 @@ const softwareList = computed(() => {
   return nodes.value.filter((node: Node) => node.type === 'tool' && node.data.reachable === true)
 })
 
+const guidanceList = computed(() => {
+  return nodes.value.filter((node: Node) => node.type === 'guidance' && node.data.reachable === true)
+})
+
 </script>
 
 <template>
@@ -19,8 +23,22 @@ const softwareList = computed(() => {
       <ul class="software-list">
         <li v-for="software in softwareList" :key="software.id">
           {{ software.data.label }}
+          <div v-if="software.data.summary" class="summary-details">
+            <p>{{ software.data.summary }}</p>
+            <p v-if="software.data.buildNotes"><strong>Build / optional setup:</strong> {{ software.data.buildNotes }}</p>
+            <p v-if="software.data.limitations"><strong>Limitations:</strong> {{ software.data.limitations }}</p>
+            <ul v-if="software.data.links">
+              <li v-for="link in software.data.links" :key="link.url">
+                <a :href="link.url" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>
+              </li>
+            </ul>
+          </div>
         </li>
       </ul>
+      <div v-for="guidance in guidanceList" :key="guidance.id" class="summary-details" role="status">
+        <strong>{{ guidance.data.label }}</strong>
+        <p>{{ guidance.data.summary }}</p>
+      </div>
     </div>
   </Panel>
 </template>
@@ -38,5 +56,14 @@ const softwareList = computed(() => {
 }
 .software-list li:hover {
   background-color: #e0ffe0;
+}
+.summary-details {
+  max-width: 24rem;
+  max-height: 40vh;
+  overflow-y: auto;
+  text-transform: none;
+}
+.summary-details p {
+  margin: 0.5em 0;
 }
 </style>

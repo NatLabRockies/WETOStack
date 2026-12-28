@@ -221,7 +221,7 @@ In the web address, this is the last component: https://github.com/&lt;account&g
 <span class="description"><ul>
 <li><code>modeling</code>: Retrieved from a numerical model</li>
 <li><code>laboratory</code>: Data from a controlled experiment such as RAAW</li>
-<li><code>field</code>: Data from systems &#34;in the field&#34;, typically in a commercial setting</li>
+<li><code>field</code>: Data from systems "in the field", typically in a commercial setting</li>
 </ul>
 </span>
         
@@ -293,7 +293,7 @@ In the web address, this is the last component: https://github.com/&lt;account&g
             <div class="card-body pl-5">
 
     <span class="badge badge-dark value-type">Type: array of enum (of string)</span><br/>
-<span class="description"><p>The wind energy system scope of the software.  System implies engineering and cost coupling</p>
+<span class="description"><p>The wind energy system scope of the software. System implies engineering and cost coupling; hydrology covers surface-water, flooding, and inundation modeling; wildfire covers wildland fire spread and fire-atmosphere interactions.</p>
 </span>
         
 
@@ -308,7 +308,7 @@ In the web address, this is the last component: https://github.com/&lt;account&g
     <span class="badge badge-dark value-type">Type: enum (of string)</span><br/>
 <div class="enum-value" id="scope_items_enum">
             <h4>Must be one of:</h4>
-            <ul class="list-group"><li class="list-group-item enum-item">"turbine"</li><li class="list-group-item enum-item">"farm"</li><li class="list-group-item enum-item">"system"</li><li class="list-group-item enum-item">"atmosphere"</li></ul>
+            <ul class="list-group"><li class="list-group-item enum-item">"turbine"</li><li class="list-group-item enum-item">"farm"</li><li class="list-group-item enum-item">"system"</li><li class="list-group-item enum-item">"atmosphere"</li><li class="list-group-item enum-item">"hydrology"</li><li class="list-group-item enum-item">"wildfire"</li></ul>
             </div>
         
 
@@ -459,7 +459,7 @@ In the web address, this is the last component: https://github.com/&lt;account&g
             <div class="card-body pl-5">
 
     <span class="badge badge-dark value-type">Type: array of enum (of string)</span><br/>
-<span class="description"><p>The fidelity with which the turbine is represented in the software model (if at all).  Options are &#39;regression&#39; (e.g. NREL CSM), &#39;lookup<em>table&#39; (e.g. in FLORIS), &#39;momentum</em>sink&#39; (e.g. in WRF), &#39;multibody<em>bem&#39; (e.g. OpenFAST), &#39;vortex</em>method&#39; (e.g. OLAF), &#39;actuator&#39; (e.g. in CFD), &#39;geometry_resolved&#39; (e.g. in CFD), &#39;SCADA&#39; (e.g. FLASC/OpenOA)</p>
+<span class="description"><p>The fidelity with which the turbine is represented in the software model (if at all).  Options are 'regression' (e.g. NLR CSM), 'lookup<em>table' (e.g. in FLORIS), 'momentum</em>sink' (e.g. in WRF), 'multibody<em>bem' (e.g. OpenFAST), 'vortex</em>method' (e.g. OLAF), 'actuator' (e.g. in CFD), 'geometry_resolved' (e.g. in CFD), 'SCADA' (e.g. FLASC/OpenOA)</p>
 </span>
         
 
@@ -682,7 +682,7 @@ In the web address, this is the last component: https://github.com/&lt;account&g
             <div class="card-body pl-5">
 
     <span class="badge badge-dark value-type">Type: boolean</span><br/>
-<span class="description"><p>Does the software generate characteristic data about it&#39;s relevant scope given a description of the system and initial and boundary conditions?</p>
+<span class="description"><p>Does the software generate characteristic data about it's relevant scope given a description of the system and initial and boundary conditions?</p>
 </span>
         
 
@@ -944,7 +944,7 @@ In the web address, this is the last component: https://github.com/&lt;account&g
             <div class="card-body pl-5">
 
     <span class="badge badge-dark value-type">Type: string</span><br/>
-<span class="description"><p>Provide the URL to the project&#39;s online documentation.</p>
+<span class="description"><p>Provide the URL to the project's online documentation.</p>
 </span>
         
 
@@ -1025,7 +1025,7 @@ In the web address, this is the last component: https://github.com/&lt;account&g
             <div class="card-body pl-5">
 
     <span class="badge badge-dark value-type">Type: boolean</span><br/>
-<span class="description"><p>Does the documentation contain a description of the public API&#39;s?</p>
+<span class="description"><p>Does the documentation contain a description of the public API's?</p>
 </span>
         
 
@@ -1391,7 +1391,7 @@ In the web address, this is the last component: https://github.com/&lt;account&g
     <span class="badge badge-dark value-type">Type: enum (of string)</span><br/>
 <div class="enum-value" id="first_class_ui_items_enum">
             <h4>Must be one of:</h4>
-            <ul class="list-group"><li class="list-group-item enum-item">"gui"</li><li class="list-group-item enum-item">"input_files"</li><li class="list-group-item enum-item">"library_interface"</li><li class="list-group-item enum-item">"web"</li></ul>
+            <ul class="list-group"><li class="list-group-item enum-item">"cli"</li><li class="list-group-item enum-item">"gui"</li><li class="list-group-item enum-item">"input_files"</li><li class="list-group-item enum-item">"library_interface"</li><li class="list-group-item enum-item">"web"</li></ul>
             </div>
         
 
@@ -1533,7 +1533,7 @@ In the web address, this is the last component: https://github.com/&lt;account&g
     <span class="badge badge-dark value-type">Type: enum (of string)</span><br/>
 <div class="enum-value" id="filetypes_items_enum">
             <h4>Must be one of:</h4>
-            <ul class="list-group"><li class="list-group-item enum-item">"csv"</li><li class="list-group-item enum-item">"custom"</li><li class="list-group-item enum-item">"hdf5"</li><li class="list-group-item enum-item">"json"</li><li class="list-group-item enum-item">"numpy binary"</li><li class="list-group-item enum-item">"pvd"</li><li class="list-group-item enum-item">"xdmf"</li><li class="list-group-item enum-item">"yaml"</li><li class="list-group-item enum-item">"xlsx"</li></ul>
+            <ul class="list-group"><li class="list-group-item enum-item">"csv"</li><li class="list-group-item enum-item">"custom"</li><li class="list-group-item enum-item">"esri_ascii_grid"</li><li class="list-group-item enum-item">"farsite_lcp"</li><li class="list-group-item enum-item">"geotiff"</li><li class="list-group-item enum-item">"grib2"</li><li class="list-group-item enum-item">"hdf5"</li><li class="list-group-item enum-item">"json"</li><li class="list-group-item enum-item">"netcdf"</li><li class="list-group-item enum-item">"numpy binary"</li><li class="list-group-item enum-item">"pvd"</li><li class="list-group-item enum-item">"vtu"</li><li class="list-group-item enum-item">"xdmf"</li><li class="list-group-item enum-item">"yaml"</li><li class="list-group-item enum-item">"xlsx"</li></ul>
             </div>
         
 
@@ -1676,6 +1676,6 @@ In the web address, this is the last component: https://github.com/&lt;account&g
 </div>
 
     <footer>
-        <p class="generated-by-footer">Generated using <a href="https://github.com/coveooss/json-schema-for-humans">json-schema-for-humans</a> on 2024-09-30 at 10:32:55 -0500</p>
+        <p class="generated-by-footer">Generated using <a href="https://github.com/coveooss/json-schema-for-humans">json-schema-for-humans</a> on 2026-12-21 at 20:51:20 -0700</p>
     </footer></body>
 </html>

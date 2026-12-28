@@ -1,0 +1,93 @@
+# General
+# WETO-supported, actively maintained supporting solver beneath SONATA.
+# Current-quarter direct-development funding has not been established.
+github_account: NLRWindSystems
+github_repo: b3_secfem
+development_status: maintenance
+programming_language: python
+license_type: mit
+# Published tag 0.2.0; metadata still reports 0.1.0.
+last_release_date: "2026-11-09"
+
+# Modeling
+# Static blade/wing section properties and recovery, not turbine dynamics or load generation.
+data_collection_methods:
+- modeling
+scope:
+- turbine
+system_type:
+- any
+system_location:
+- any
+time_domain: steady
+turbine_model:
+- N/A
+wake_model:
+- N/A
+does_controls: false
+does_costs: false
+does_data_analysis: false
+does_design: true
+does_design_optimization: false
+does_simulation: true
+does_loads: false
+tags:
+- 2D cross-section finite elements
+- composite blades and wings
+- section stiffness and mass matrices
+- shear and tension centres
+- elastic and mass centres
+- stress and strain recovery
+- Saint-Venant warping
+- FEniCSx production backend
+- serial MFEM cross-check backend
+- supporting solver for SONATA
+- CPU-only single MPI rank
+- independent section jobs on HPC
+
+# Distribution
+# Owner-supported platforms; single-rank solves, not a distributed section solver or GPU code.
+# FEniCSx/PETSc/MPI must be provisioned separately; automatic MFEM packaging is Linux-only.
+# Build metadata and a release workflow do not establish a published package channel.
+supported_platforms:
+- linux
+- windows
+- macos
+- HPC
+
+# Documentation
+# README and documentation sources; no published documentation site verified.
+documentation_url: https://github.com/NLRWindSystems/b3_secfem
+has_user_docs: true
+has_cli_docs: true
+has_installation_docs: true
+has_getting_started_docs: true
+has_examples_tutorials: true
+
+# Testing
+# Blocking CI covers materials/rotation/config only; MFEM CI is optional and can skip numerics.
+# No measured coverage or successful production-solver CI run claimed.
+testing_framework: true
+continuous_testing: true
+test_documentation: true
+# Assembly/solve profiling exists, not a measured speed guarantee or CI performance gate.
+performance_tests: true
+
+# Interfaces
+first_class_ui:
+- library_interface
+- cli
+has_cli: true
+language_interfaces:
+- python
+
+# Input / Output
+# VTU is read by the gxbeam mesh adapter; no blanket file-stability policy established.
+filetypes:
+- json
+- xdmf
+- vtu
+
+# WETO Integrations
+# SONATA calls b3_secfem directly: record that dependency in sonata.yaml, not here.
+# No direct WISDEM, WEIS or OpenFAST integration exists yet.

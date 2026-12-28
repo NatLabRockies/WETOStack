@@ -1,11 +1,14 @@
 active:
 - amr-wind
+- b3_secfem
 - dw_tap
 - dwind
 - erf
 - fastfarm
 - flasc
+- flare
 - floris
+- flume
 - hercules
 - hopp
 - kynema

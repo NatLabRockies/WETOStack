@@ -1,0 +1,101 @@
+# General
+# WETO-supported high-fidelity companion to ERF for extreme-events modeling.
+github_account: erf-model
+github_repo: FLARE
+development_status: new_features
+programming_language: c++
+# ERF license includes additional Enhancements terms; no exact schema mapping is established.
+# https://github.com/erf-model/FLARE/blob/development/LICENSE.md
+# No tagged FLARE release is available; ERF's release is not a FLARE release date.
+
+# Modeling
+# Covers fire/smoke, optional dust, grid-infrastructure structures, and shipped helpers.
+data_collection_methods:
+- modeling
+scope:
+- atmosphere
+- wildfire
+system_type:
+- any
+system_location:
+- land
+time_domain: dynamic
+turbine_model:
+- N/A
+wake_model:
+- N/A
+does_controls: false
+does_costs: false
+does_data_analysis: false
+does_design: false
+does_design_optimization: false
+does_simulation: true
+# Optional tower/conductor modules calculate structural loads and thermal response.
+does_loads: true
+tags:
+- extreme events
+- high fidelity
+- wildland fire
+- two-way fire-atmosphere coupling
+- refined surface fire grid
+- Rothermel rate of spread
+- Huygens-style fire-front propagation
+- level-set fire-front propagation
+- fuel moisture
+- ember spotting and crown fire
+- wildland-urban interface
+- smoke transport
+- optional dust emission and air-quality diagnostics
+- critical grid infrastructure fire impacts
+- optional tower and conductor structural and thermal response
+- AMReX
+- MPI
+- GPU acceleration
+- geospatial preprocessing
+
+# Distribution
+# HPC and GPU execution are owner-confirmed; CUDA CI is compile-only.
+supported_platforms:
+- linux
+- windows
+- macos
+- HPC
+
+# Documentation
+# No published FLARE documentation site yet; README and Sphinx sources are in the repo.
+documentation_url: https://github.com/erf-model/FLARE
+has_user_docs: true
+has_cli_docs: true
+has_installation_docs: true
+has_getting_started_docs: true
+has_examples_tutorials: true
+
+# Testing
+# FLARE-specific CTest/GoogleTest suites; inherited ERF scaling is not FLARE coverage.
+testing_framework: true
+continuous_testing: true
+test_documentation: true
+
+# Interfaces
+# Python preparation tools do not establish a Python solver API.
+first_class_ui:
+- cli
+- input_files
+has_cli: true
+
+# Input / Output
+# Includes shipped tools; NetCDF output is atmospheric, not the unimplemented dust readers.
+filetypes:
+- csv
+- custom
+- esri_ascii_grid
+- farsite_lcp
+- geotiff
+- json
+- netcdf
+
+# WETO Integrations
+# ERF is a required library. Two-way physical feedback does not imply a reciprocal dependency.
+dependencies:
+- - erf
+  - direct

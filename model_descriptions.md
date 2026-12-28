@@ -47,6 +47,17 @@ ROSCO
 ROSCO Toolbox
 ERF
 
+FLUME
+https://github.com/erf-model/FLUME
+FLUME is a two-dimensional shallow-water simulator for rainfall-driven flooding, river inflow, and coastal inundation. Built on AMReX, it runs standalone or coupled to ERF to use atmospheric rain, wind, and pressure forcing.
+WETO supports active development of FLUME as part of the high-fidelity suite, in tandem with ERF for extreme-events analysis.
+
+FLARE
+https://github.com/erf-model/FLARE
+FLARE is ERF’s wildland-fire and smoke model, coupling fire spread on a refined surface grid with atmospheric winds, temperature, and humidity. It returns fire heat, moisture, and smoke to the atmosphere and includes optional dust-emission and air-quality modeling.
+Optional tower and conductor models support computing fire impacts on critical grid infrastructure.
+FLARE requires the ERF library for two-way fire–atmosphere physics. WETO supports active development of FLARE as a high-fidelity companion to ERF for extreme-events analysis.
+
 ADAMS2AD: The MSC.ADAMS-to-AeroDyn (ADAMS2AD) interface is a software package for simulating the coupled dynamic response of horizontal-axis wind turbines.
 
 BladeFS: Blade Fatigue Static (BladeFS) is a MATLAB script that was developed to determine loads and deflections associated with fatigue and static structural testing of wind turbine blades using matrix based finite element analysis.
@@ -127,6 +138,18 @@ This software assesses optimal designs for the deployment of utility-scale hybri
 INN Airfoil Tools
 Release Date: May 17, 2022
 This software package contains code to perform airfoil inverse shape design using a sparsified invertible neural network model. This is a specialized deep learning architecture that enables both network weights to be shared to evaluate forward or inverse passes through the network. As a design tool, this network allows practitioners to specify aerodynamic and structural properties and generate shapes that satisfy those properties. 
+
+SONATA
+https://github.com/nlrwindsystems/sonata
+Toolbox for Multidisciplinary Rotor Blade Design Environment for Structural Optimization and Aeroelastic Analysis.
+
+b3_secfem
+Release Date: Nov. 9, 2026 (published tag 0.2.0)
+https://github.com/NLRWindSystems/b3_secfem
+b3_secfem is a two-dimensional finite-element cross-section solver for composite wind-turbine blades and wings. It computes section stiffness and mass matrices, section centres, and stress/strain recovery using a FEniCSx production backend, with a serial MFEM backend for independent cross-checks.
+WETO supports active maintenance of b3_secfem; this catalog status does not imply new feature development.
+SONATA calls b3_secfem directly as a supporting cross-section solver. b3_secfem has no direct integrations with WISDEM, WEIS, or OpenFAST.
+Linux, macOS, Windows, and HPC environments are supported. Solves are serial-only, with no GPU acceleration or distributed solves.
 
 WISDEM/dakota_driver
 Release Date: July 17, 2013
@@ -280,9 +303,10 @@ turbine-models
 Release Date: Dec. 22, 2020
 This GitHub repo hosts an archive of turbine models already in the public domain. It includes mainly tabular power and thrust (when available) curve data in .csv files, other technical data, and documentation and references built with Sphinx/GitHub Pages. There is a script called "curve_parser.py" to assist with the parsing of power and thrust curves, but this repo is mostly a central location for turbine model data.
 
-WIND Toolkit Highly Scalable Data Service API Examples
-Release Date: Dec. 26, 2017
-The WIND Toolkit Highly Scalable Data Service API examples provide example Python software notebooks and a javascript visualization that demonstrate use of the HSDS API using data for NREL's WIND Toolkit.
+WTK
+Release Date: Dec. 4, 2026
+https://github.com/NatLabRockies/wtk
+WTK post-processes WRF, HRRR, and ERA5 weather-model output into standardized wind/weather resource time-series HDF5 files for downstream analysis.
 
 WindView
 Release Date: Oct. 2, 2018

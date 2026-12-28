@@ -22,6 +22,8 @@ mindmap
         hfm(High Fidelity Models)
             ExaWind
             ERF
+                FLUME
+                FLARE
             kynema
             pyNuMAD
 
@@ -30,6 +32,8 @@ mindmap
             WISDEM
             WindSE
             HOPP
+            SONATA
+                b3_secfem
 			   Ard
 
         ctrl(Controls)
@@ -40,6 +44,7 @@ mindmap
 
         ra(Resource Assessment)
             DW TAP
+            WTK
 
         cost(Cost Models)
             LandBOSSE

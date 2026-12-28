@@ -115,10 +115,13 @@ schema = {
 
         ## Modeling
         "scope": {
-            "description": "The wind energy system scope of the software.  System implies engineering and cost coupling",
+            "description": "The wind energy system scope of the software. "
+                            "System implies engineering and cost coupling; hydrology covers "
+                            "surface-water, flooding, and inundation modeling; wildfire covers "
+                            "wildland fire spread and fire-atmosphere interactions.",
             "type": "array",
             "items": {
-                "enum": ["turbine", "farm", "system", "atmosphere"]
+                "enum": ["turbine", "farm", "system", "atmosphere", "hydrology", "wildfire"]
             }
         },
         "system_type": {
@@ -363,6 +366,7 @@ schema = {
             "type": "array",
             "items": {
                 "enum": [
+                    "cli",
                     "gui",
                     "input_files",
                     "library_interface",
@@ -397,10 +401,16 @@ schema = {
                 "enum": [
                     "csv",
                     "custom",
+                    "esri_ascii_grid",
+                    "farsite_lcp",
+                    "geotiff",
+                    "grib2",
                     "hdf5",
                     "json",
+                    "netcdf",
                     "numpy binary",
                     "pvd",
+                    "vtu",
                     "xdmf",
                     "yaml",
                     "xlsx",

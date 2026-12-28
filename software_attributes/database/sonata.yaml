@@ -77,6 +77,9 @@ file_structure_stability: stable
 
 # WETO Integrations
 dependencies:
+# Owner-confirmed direct section-solver call; preserve existing historical integrations.
+-   - b3_secfem
+    - direct
 -   - openfast
     - indirect
 -   - wisdem

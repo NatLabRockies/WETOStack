@@ -1,0 +1,91 @@
+# General
+# WETO-supported high-fidelity companion to ERF for extreme-events modeling.
+github_account: erf-model
+github_repo: FLUME
+development_status: new_features
+programming_language: c++
+# License has additional ERF Enhancements terms; no exact schema mapping is established.
+# https://github.com/erf-model/FLUME/blob/development/LICENSE.md
+# No tagged release is available; a development commit is not a release date.
+
+# Modeling
+# Portfolio placement under ERF does not make the flood solver atmospheric.
+data_collection_methods:
+- modeling
+scope:
+- hydrology
+system_type:
+- any
+system_location:
+- any
+time_domain: dynamic
+turbine_model:
+- N/A
+wake_model:
+- N/A
+does_controls: false
+does_costs: false
+does_data_analysis: false
+does_design: false
+does_design_optimization: false
+does_simulation: true
+does_loads: false
+tags:
+- extreme events
+- high fidelity
+- two-dimensional depth-averaged shallow-water equations
+- finite volume
+- uniform grid
+- wetting and drying
+- rainfall-driven flooding
+- river inflow
+- coastal inundation
+- Manning friction
+- AMReX
+- MPI
+- GPU acceleration
+- optional ERF atmospheric forcing
+- geospatial preprocessing
+
+# Distribution
+# macOS, HPC, and GPU execution are owner-confirmed; CI runtime coverage is narrower.
+supported_platforms:
+- linux
+- windows
+- macos
+- HPC
+
+# Documentation
+documentation_url: https://erf-model.github.io/FLUME/
+has_user_docs: true
+has_cli_docs: true
+has_installation_docs: true
+has_getting_started_docs: true
+has_examples_tutorials: true
+
+# Testing
+# CTest and Python run/check scripts; GPU CI is compile/link-only.
+testing_framework: true
+continuous_testing: true
+test_documentation: true
+
+# Interfaces
+# Python preparation tools do not establish a Python solver API.
+first_class_ui:
+- cli
+- input_files
+has_cli: true
+
+# Input / Output
+# Includes the shipped geospatial preparation tools as well as the solver.
+filetypes:
+- custom
+- esri_ascii_grid
+- geotiff
+- netcdf
+
+# WETO Integrations
+# Optional direct coupled-mode dependency; standalone operation is also supported.
+dependencies:
+- - erf
+  - direct

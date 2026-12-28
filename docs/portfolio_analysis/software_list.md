@@ -53,6 +53,8 @@ Select one or a combination of categories to down-select projects.
   <a href="https://github.com/exawind/nalu-wind"><div class="filterDiv all turbine high time exawind">NALU-Wind</div></a>
   <a href="https://github.com/kynema/kynema"><div class="filterDiv all turbine high time exawind">kynema</div></a>
   <a href="https://github.com/erf-model/ERF"><div class="filterDiv all farm high time resource">ERF</div></a>
+  <a href="https://github.com/erf-model/FLUME"><div class="filterDiv all high time">FLUME</div></a>
+  <a href="https://github.com/erf-model/FLARE"><div class="filterDiv all high time">FLARE</div></a>
   <a href="https://github.com/sandialabs/pyNuMAD"><div class="filterDiv all component high time">pyNuMAD</div></a>
   <a href="https://github.com/nlrwindsystems/weis"><div class="filterDiv all turbine low middle time freq design">WEIS</div></a>
   <a href="https://github.com/nlrwindsystems/wisdem"><div class="filterDiv all turbine low steady design cost wisdem">WISDEM</div></a>
@@ -60,6 +62,7 @@ Select one or a combination of categories to down-select projects.
   <a href="https://github.com/natlabrockies/windse"><div class="filterDiv all farm middle time design">WindSE</div></a>
   <a href="https://github.com/natlabrockies/hopp"><div class="filterDiv all turbine low steady design">HOPP</div></a>
   <a href="https://github.com/nlrwindsystems/sonata"><div class="filterDiv all component middle steady design">SONATA</div></a>
+  <a href="https://github.com/NLRWindSystems/b3_secfem"><div class="filterDiv all component design steady">b3_secfem</div></a>
   <a href="https://github.com/natlabrockies/rosco"><div class="filterDiv all component middle time controls">ROSCO</div></a>
   <a href="https://github.com/natlabrockies/floris"><div class="filterDiv all farm low steady controls">FLORIS</div></a>
   <a href="https://github.com/natlabrockies/flasc"><div class="filterDiv all farm operations middle time controls">FLASC</div></a>
@@ -107,7 +110,7 @@ Select one or a combination of categories to down-select projects.
   <a href="https://github.com/natlabrockies/magma"><div class="filterDiv all grid">MAGMA</div></a>
   <a href="https://github.com/natlabrockies/reeds-2.0"><div class="filterDiv all grid">ReEDS</div></a>
   <a href="https://github.com/natlabrockies/sup3r"><div class="filterDiv all time resource">Super Resolution</div></a>
-  <a href="https://www.nlr.gov/grid/wind-toolkit.html"><div class="filterDiv all time resource">Wind Toolkit</div></a>
+  <a href="https://github.com/NatLabRockies/wtk"><div class="filterDiv all time resource prepost">WTK</div></a>
 </div>
 ```
 

@@ -1,16 +1,14 @@
 # General
 github_account: NatLabRockies
-github_repo: hsds-examples
-active_funding: true
+github_repo: wtk
 development_status: new_features
 programming_language: python
-license_type: bsd-4-clause
+license_type: bsd-3-clause
 
 # Technology
 data_collection_methods:
-- field
 - modeling
-last_release_date: "2023-09-05"
+last_release_date: "2026-12-04"
 scope:
 - atmosphere
 system_type:
@@ -31,51 +29,47 @@ does_simulation: false
 does_loads: false
 tags:
 - wind toolkit
-- atmospheric modeling
+- weather data post-processing
 - resource estimation
 - wind integration national dataset
 
 # Distribution
 supported_platforms:
     - any
-# package_manager:
-# package_manager_url:
-installation_complexity: 8
+package_manager: []
+package_manager_url: []
 
 # Documentation
-documentation_url: https://www.nlr.gov/grid/wind-toolkit.html
+documentation_url: https://github.com/NatLabRockies/wtk
 has_user_docs: true
 has_developer_docs: true
 has_api_docs: true
-has_cli_docs: false
+has_cli_docs: true
 has_installation_docs: true
-has_getting_started_docs: false
+has_getting_started_docs: true
 has_examples_tutorials: true
 has_design_intent_statement: false
-readability: 4
-project_coverage: 5
 
 # Testing
-testing_framework: false
 continuous_testing: false
-test_coverage: 0
 test_documentation: false
 performance_tests: false
 
 # Interfaces
 first_class_ui:
+- cli
 - library_interface
-has_cli: false
+has_cli: true
 language_interfaces:
 - python
-feature_accessibility: 80
 
 # Input / Output
 filetypes:
 - json
 - csv
-- custom
-file_structure_stability: in_development
+- grib2
+- netcdf
+- hdf5
 
 # WETO Integrations
 #dependencies:

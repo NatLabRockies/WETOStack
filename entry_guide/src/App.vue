@@ -6,6 +6,7 @@ import ControlsTab from './tabs/ControlsTab.vue';
 import CostsTab from './tabs/CostsTab.vue';
 import DataTab from './tabs/DataTab.vue';
 import DesignTab from './tabs/DesignTab.vue';
+import ExtremeEventsTab from './tabs/ExtremeEventsTab.vue';
 import MetoceanTab from './tabs/MetoceanTab.vue';
 import PerformanceTab from './tabs/PerformanceTab.vue';
 
@@ -14,6 +15,7 @@ const tabList: TabItem[] = [
     { title: 'Costs', component: CostsTab },
     { title: 'Data', component: DataTab },
     { title: 'Design', component: DesignTab },
+    { title: 'Extreme Events', component: ExtremeEventsTab },
     { title: 'Metocean', component: MetoceanTab },
     { title: 'Performance', component: PerformanceTab }
 ];
